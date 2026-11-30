@@ -208,5 +208,19 @@
   "sales_30d": 108,
   "unique_buyers_30d": 52,
   "volume_30d": 20.808
+ },
+ {
+  "date": "2026-11-30",
+  "holders": 1371,
+  "floor": 0.1788,
+  "clusters": 48,
+  "clustered_share": 0.1259,
+  "exactly3_in_clusters": 6,
+  "top5_supply_share": 0.0879,
+  "top5_volume_share_90d": 0.4224,
+  "airdrop_dumpers": 2,
+  "sales_30d": 109,
+  "unique_buyers_30d": 52,
+  "volume_30d": 20.899
  }
 ]
