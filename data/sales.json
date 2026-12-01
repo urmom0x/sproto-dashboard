@@ -1,5 +1,5 @@
 {
-"last_ts": 1795979567,
+"last_ts": 1796082311,
 "sales": [
 {
 "buyer": "0xb5c43489a2d10f0674a6c1ad9b1e2c1886d1e78d",
@@ -5376,6 +5376,66 @@
 "token": "986",
 "ts": 1795979567,
 "tx": "0x1c0ff217b3d4a9799509c512a346137151cc6d95655775025f453446ae65473b"
+},
+{
+"buyer": "0x7b86f201e45d6e37c5c2b9ed8db85f4e13a0013c",
+"market": "OpenSea",
+"price": 0.1789,
+"price_eth": 0.1789,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x805963efd6879d60dec77225e5d1550290807b74",
+"symbol": "ETH",
+"token": "3318",
+"ts": 1796060747,
+"tx": "0x9c2156a20d068687d86b8f8f1dedc2211e1d9e9d39782d2927857de5606c387c"
+},
+{
+"buyer": "0x994b470248b6f9bbede09422a15990efdb793096",
+"market": "OpenSea",
+"price": 0.158,
+"price_eth": 0.158,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xe2cfba3e0a8ce0825c5cbefdc60d7e78cc35aaf3",
+"symbol": "WETH",
+"token": "452",
+"ts": 1796077427,
+"tx": "0x96bec7c0b4f8d00b30add9bb2d034dcc92891156f1331652976333ccd9d2b5c0"
+},
+{
+"buyer": "0x994b470248b6f9bbede09422a15990efdb793096",
+"market": "OpenSea",
+"price": 0.158,
+"price_eth": 0.158,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xe2cfba3e0a8ce0825c5cbefdc60d7e78cc35aaf3",
+"symbol": "WETH",
+"token": "2287",
+"ts": 1796077463,
+"tx": "0xe6c1abeee686931f4c6bdf4286b5b86fa95ffe35180d9b427aa9ab4a0d5d8234"
+},
+{
+"buyer": "0x994b470248b6f9bbede09422a15990efdb793096",
+"market": "OpenSea",
+"price": 0.158,
+"price_eth": 0.158,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xe2cfba3e0a8ce0825c5cbefdc60d7e78cc35aaf3",
+"symbol": "WETH",
+"token": "1083",
+"ts": 1796077559,
+"tx": "0x865aa446dd005dbdd984ef21504a5af539ee22889c7df511dd4188fb06dbeca2"
+},
+{
+"buyer": "0x7b86f201e45d6e37c5c2b9ed8db85f4e13a0013c",
+"market": "OpenSea",
+"price": 0.244,
+"price_eth": 0.244,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x994b470248b6f9bbede09422a15990efdb793096",
+"symbol": "ETH",
+"token": "2287",
+"ts": 1796082311,
+"tx": "0x278396da78769400c5403448744ea743aa96f3141ef60613ba3ac49e034e7aec"
 }
 ],
 "tx_to": {
