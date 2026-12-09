@@ -1,5 +1,5 @@
 {
-"last_ts": 1796565275,
+"last_ts": 1796740115,
 "sales": [
 {
 "buyer": "0xb5c43489a2d10f0674a6c1ad9b1e2c1886d1e78d",
@@ -5592,6 +5592,42 @@
 "token": "3072",
 "ts": 1796565275,
 "tx": "0xb6e29d33462e8067aaff5079177e6e49cd80eeac91a098406348d6a68f71c480"
+},
+{
+"buyer": "0x33aaec8f773a0023f929eb075dc68053b6c4f5ed",
+"market": "OpenSea",
+"price": 0.175,
+"price_eth": 0.175,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xfe59f409d7a05f8e24aa90626186cc820c8e3005",
+"symbol": "WETH",
+"token": "1661",
+"ts": 1796738603,
+"tx": "0x2ae8676a5b132ac6041eeb7bfdd55cf5b76562c1bb0d94bfce0ea74619f97d54"
+},
+{
+"buyer": "0x8f5df0872f19b6c8c416294c69afa3c4fe0f9654",
+"market": "OpenSea",
+"price": 0.174,
+"price_eth": 0.174,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xfe59f409d7a05f8e24aa90626186cc820c8e3005",
+"symbol": "WETH",
+"token": "2239",
+"ts": 1796738603,
+"tx": "0x2ae8676a5b132ac6041eeb7bfdd55cf5b76562c1bb0d94bfce0ea74619f97d54"
+},
+{
+"buyer": "0xf4174ab1a9cf93217279ab0484ffc78ab7c7b83e",
+"market": "OpenSea",
+"price": 0.18,
+"price_eth": 0.18,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xbc7bb09d663c46095e00c9240a7f4201fd41a14d",
+"symbol": "ETH",
+"token": "3112",
+"ts": 1796740115,
+"tx": "0xa964eacf973d3816121eebdb9fd7d264febca1ab35b067d64d7885bd0d96a3cf"
 }
 ],
 "tx_to": {
