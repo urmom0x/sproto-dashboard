@@ -1,5 +1,5 @@
 {
-"last_ts": 1797046583,
+"last_ts": 1797115907,
 "sales": [
 {
 "buyer": "0xb5c43489a2d10f0674a6c1ad9b1e2c1886d1e78d",
@@ -5688,6 +5688,66 @@
 "token": "452",
 "ts": 1797046583,
 "tx": "0xdab8a3496292225f06a62ba90b249903565811e5bb87f09655d2c8c125f8f0c4"
+},
+{
+"buyer": "0x3ffee69e0e9be77ec29fa516dd0c1f09f8a4859d",
+"market": "OpenSea",
+"price": 0.1798,
+"price_eth": 0.1798,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xcfb424f19e34a8251481b680dd53c9f43e89e83e",
+"symbol": "ETH",
+"token": "251",
+"ts": 1797085499,
+"tx": "0xae72bab183a44c245d5516d34ff46991c12072c1c01936baca9c4f016f0c3810"
+},
+{
+"buyer": "0x72182e2ba8f07404c70b0b83d64871ab743b1589",
+"market": "OpenSea",
+"price": 0.159,
+"price_eth": 0.159,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x59f8212ac5eb1823f14f748c47e0b9bdb11e80d5",
+"symbol": "WETH",
+"token": "452",
+"ts": 1797099851,
+"tx": "0xfa0daf21578d7b40983cd498502b8183cfac88d8034ebd2aa9f50918a87373cc"
+},
+{
+"buyer": "0x59f8212ac5eb1823f14f748c47e0b9bdb11e80d5",
+"market": "OpenSea",
+"price": 0.1798,
+"price_eth": 0.1798,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xcfb424f19e34a8251481b680dd53c9f43e89e83e",
+"symbol": "ETH",
+"token": "1542",
+"ts": 1797099899,
+"tx": "0x635beab47d5fe086ece0a314919e2ec684001125511f1b0e8c21f331ab9d6913"
+},
+{
+"buyer": "0xbc7bb09d663c46095e00c9240a7f4201fd41a14d",
+"market": "OpenSea",
+"price": 0.157,
+"price_eth": 0.157,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x3e847015084b182dd47aad0e95e005c51e1fe715",
+"symbol": "WETH",
+"token": "1044",
+"ts": 1797104603,
+"tx": "0xfcbfcd22adea1daa1ba55d0bf3e53a7fb078887dfef68e4b76e8ae2ea7887e49"
+},
+{
+"buyer": "0x975311468dfb7e6b787232e82d9f8b03fd5435de",
+"market": "OpenSea",
+"price": 0.1726,
+"price_eth": 0.1726,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xbc7bb09d663c46095e00c9240a7f4201fd41a14d",
+"symbol": "ETH",
+"token": "1044",
+"ts": 1797115907,
+"tx": "0x638d18d0f98f34877d8e9c437314dcd5557fc96910d8e230cbcc0162cf8fe7e3"
 }
 ],
 "tx_to": {
