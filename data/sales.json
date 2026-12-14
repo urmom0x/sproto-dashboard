@@ -1,5 +1,5 @@
 {
-"last_ts": 1797115907,
+"last_ts": 1797226163,
 "sales": [
 {
 "buyer": "0xb5c43489a2d10f0674a6c1ad9b1e2c1886d1e78d",
@@ -5748,6 +5748,18 @@
 "token": "1044",
 "ts": 1797115907,
 "tx": "0x638d18d0f98f34877d8e9c437314dcd5557fc96910d8e230cbcc0162cf8fe7e3"
+},
+{
+"buyer": "0xede0df61313246a214a90707014ce77c36ac252d",
+"market": "OpenSea",
+"price": 0.205,
+"price_eth": 0.205,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xb497070466dc15fa6420b4781bb0352257146495",
+"symbol": "ETH",
+"token": "2909",
+"ts": 1797226163,
+"tx": "0x03180499181b20c81b82b10540ebc7db433ce21e1be9bd73fc40b5e589e42667"
 }
 ],
 "tx_to": {
