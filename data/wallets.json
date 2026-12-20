@@ -1319,6 +1319,14 @@
 "funder": "0x69ed24795649c23f9c13bfe317432fe0e679f1f6",
 "is_contract": false
 },
+"0x1cda75b8204114f30ecaace8f1dc45ba5fabf6bb": {
+"first_ts": 1735227683,
+"fund_eth": 0.0175,
+"fund_ts": 1735227683,
+"fund_via": null,
+"funder": "0xb2be6744a14173912d087e37c94073c6ccd951cb",
+"is_contract": true
+},
 "0x1d31a76dfa33ef40568206ceb1ea3b185cc77ad1": {
 "first_ts": null,
 "fund_eth": null,
