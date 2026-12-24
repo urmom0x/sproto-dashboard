@@ -1,5 +1,5 @@
 {
-"last_ts": 1797993575,
+"last_ts": 1798044071,
 "sales": [
 {
 "buyer": "0xb5c43489a2d10f0674a6c1ad9b1e2c1886d1e78d",
@@ -6612,6 +6612,18 @@
 "token": "1023",
 "ts": 1797993575,
 "tx": "0xbaaab5a710f156e56a55c55edcc1a39855564de53680229bf85e3d7f9b6ad44e"
+},
+{
+"buyer": "0x994b470248b6f9bbede09422a15990efdb793096",
+"market": "OpenSea",
+"price": 0.168,
+"price_eth": 0.168,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x8c85f3e4d45e02f65cd67d22d0d33518fb180730",
+"symbol": "WETH",
+"token": "76",
+"ts": 1798044071,
+"tx": "0x8112c87f079235141ffd89bc06a346b600c3086add0b043bc9fec80446aacb50"
 }
 ],
 "tx_to": {
