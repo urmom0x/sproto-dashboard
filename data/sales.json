@@ -1,5 +1,5 @@
 {
-"last_ts": 1798044071,
+"last_ts": 1798148759,
 "sales": [
 {
 "buyer": "0xb5c43489a2d10f0674a6c1ad9b1e2c1886d1e78d",
@@ -6624,6 +6624,102 @@
 "token": "76",
 "ts": 1798044071,
 "tx": "0x8112c87f079235141ffd89bc06a346b600c3086add0b043bc9fec80446aacb50"
+},
+{
+"buyer": "0x798c4d95f5c186ea4fa2838cda5e797a28f982e6",
+"market": "OpenSea",
+"price": 0.1723,
+"price_eth": 0.1723,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xbd726bfb7a8ca001e03f63f4119a0ed465ff78e8",
+"symbol": "ETH",
+"token": "2523",
+"ts": 1798129019,
+"tx": "0x9b9115235f264fd1c821ff33d8aae44e1779d4234c577350911842d6253e5a15"
+},
+{
+"buyer": "0x8c85f3e4d45e02f65cd67d22d0d33518fb180730",
+"market": "OpenSea",
+"price": 0.23,
+"price_eth": 0.23,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x9794732d78bb37130830fbfc78ec795cae080164",
+"symbol": "ETH",
+"token": "1023",
+"ts": 1798130603,
+"tx": "0x0476a2c2926f7855c4641ea9dd422f43bf0cf7dbda7ce80ddfe1a512193d94b7"
+},
+{
+"buyer": "0x47a1358b76d1ab022993e757b6365b9f346e7754",
+"market": "OpenSea",
+"price": 0.175,
+"price_eth": 0.175,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x2c3f5e2662b17209500ed1e7640fb8f602eea796",
+"symbol": "ETH",
+"token": "1177",
+"ts": 1798148759,
+"tx": "0x48f968546a28cd26f91caead23beedb05a98e55063c17cc308f76022214d6f27"
+},
+{
+"buyer": "0x47a1358b76d1ab022993e757b6365b9f346e7754",
+"market": "OpenSea",
+"price": 0.1748,
+"price_eth": 0.1748,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x994b470248b6f9bbede09422a15990efdb793096",
+"symbol": "ETH",
+"token": "1484",
+"ts": 1798148759,
+"tx": "0x48f968546a28cd26f91caead23beedb05a98e55063c17cc308f76022214d6f27"
+},
+{
+"buyer": "0x47a1358b76d1ab022993e757b6365b9f346e7754",
+"market": "OpenSea",
+"price": 0.1748,
+"price_eth": 0.1748,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x994b470248b6f9bbede09422a15990efdb793096",
+"symbol": "ETH",
+"token": "76",
+"ts": 1798148759,
+"tx": "0x48f968546a28cd26f91caead23beedb05a98e55063c17cc308f76022214d6f27"
+},
+{
+"buyer": "0x47a1358b76d1ab022993e757b6365b9f346e7754",
+"market": "OpenSea",
+"price": 0.1748,
+"price_eth": 0.1748,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x994b470248b6f9bbede09422a15990efdb793096",
+"symbol": "ETH",
+"token": "284",
+"ts": 1798148759,
+"tx": "0x48f968546a28cd26f91caead23beedb05a98e55063c17cc308f76022214d6f27"
+},
+{
+"buyer": "0x47a1358b76d1ab022993e757b6365b9f346e7754",
+"market": "OpenSea",
+"price": 0.1748,
+"price_eth": 0.1748,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x994b470248b6f9bbede09422a15990efdb793096",
+"symbol": "ETH",
+"token": "1164",
+"ts": 1798148759,
+"tx": "0x48f968546a28cd26f91caead23beedb05a98e55063c17cc308f76022214d6f27"
+},
+{
+"buyer": "0x47a1358b76d1ab022993e757b6365b9f346e7754",
+"market": "OpenSea",
+"price": 0.1749,
+"price_eth": 0.1749,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xd875e4d4637577e5e9ab4808cb321d8e03aa5c33",
+"symbol": "ETH",
+"token": "2260",
+"ts": 1798148759,
+"tx": "0x48f968546a28cd26f91caead23beedb05a98e55063c17cc308f76022214d6f27"
 }
 ],
 "tx_to": {
