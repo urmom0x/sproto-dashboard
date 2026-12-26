@@ -2,20 +2,20 @@
 "intervals": [
 {
 "interval": "one_day",
-"sales": 7,
-"volume": 1.2214,
+"sales": 0,
+"volume": 0.0,
 "volume_symbol": "ETH"
 },
 {
 "interval": "seven_day",
-"sales": 55,
-"volume": 9.9494,
+"sales": 26,
+"volume": 4.8347,
 "volume_symbol": "ETH"
 },
 {
 "interval": "thirty_day",
-"sales": 114,
-"volume": 22.038500000000003,
+"sales": 113,
+"volume": 21.6185,
 "volume_symbol": "ETH"
 }
 ],
