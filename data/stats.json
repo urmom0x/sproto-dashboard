@@ -8,23 +8,23 @@
 },
 {
 "interval": "seven_day",
-"sales": 26,
-"volume": 4.8347,
+"sales": 16,
+"volume": 2.9156,
 "volume_symbol": "ETH"
 },
 {
 "interval": "thirty_day",
 "sales": 113,
-"volume": 21.6185,
+"volume": 21.624399999999998,
 "volume_symbol": "ETH"
 }
 ],
 "total": {
-"floor_price": 0.1847,
+"floor_price": 0.1867,
 "floor_price_symbol": "ETH",
-"num_owners": 1380,
-"sales": 22206,
-"volume": 12745.78925063522,
+"num_owners": 1381,
+"sales": 22208,
+"volume": 12746.153150635222,
 "volume_symbol": "ETH"
 }
 }
