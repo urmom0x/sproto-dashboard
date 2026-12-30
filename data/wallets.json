@@ -5615,6 +5615,14 @@
 "funder": "0x564286362092d8e7936f0549571a803b203aaced",
 "is_contract": false
 },
+"0x7de7ba0a76a793e270084fedcb0ca37c616373ba": {
+"first_ts": 1782945287,
+"fund_eth": 0.005,
+"fund_ts": 1782945287,
+"fund_via": null,
+"funder": "0xb06c6663513865849682377cade263e8430053c3",
+"is_contract": false
+},
 "0x7dec05809174575e9004d0b776a617f0ffc852e4": {
 "first_ts": 1725521147,
 "fund_eth": 0.8284840352940441,
@@ -7909,6 +7917,14 @@
 "fund_ts": 1597266051,
 "fund_via": null,
 "funder": "0xeafa4274ad641adc2c9d5017a87b70efcd85fba1",
+"is_contract": true
+},
+"0xb19381cb9049b501319ddfd04c419494f2453a21": {
+"first_ts": 1681154387,
+"fund_eth": 3.0,
+"fund_ts": 1681154387,
+"fund_via": null,
+"funder": "0x34c708874e1a93d89f8b868ca186b99626ab96b5",
 "is_contract": true
 },
 "0xb25eada9a72a1ed3e5cc324fe3c4cf5628f26105": {
@@ -10278,6 +10294,14 @@
 "fund_via": null,
 "funder": "0xb5d85cbf7cb3ee0d56b3bb207d5fc4b82f43f511",
 "is_contract": true
+},
+"0xe6a2d99f1150a8c95c0542360feafca509774bc8": {
+"first_ts": 1749390815,
+"fund_eth": 0.005422085715950585,
+"fund_ts": 1749390815,
+"fund_via": null,
+"funder": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+"is_contract": false
 },
 "0xe6f5a1a682e9ef61cdfc946a97d5a627ea9211a0": {
 "first_ts": null,
