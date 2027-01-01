@@ -1,5 +1,5 @@
 {
-"last_ts": 1798687931,
+"last_ts": 1798765919,
 "sales": [
 {
 "buyer": "0xb5c43489a2d10f0674a6c1ad9b1e2c1886d1e78d",
@@ -6996,6 +6996,66 @@
 "token": "1620",
 "ts": 1798687931,
 "tx": "0xf39d618f4e82e07c8280af28ea4aba25e819eb6f9ec396eb398628953e7f7d2a"
+},
+{
+"buyer": "0x7de7ba0a76a793e270084fedcb0ca37c616373ba",
+"market": "OpenSea",
+"price": 0.1727,
+"price_eth": 0.1727,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xd875e4d4637577e5e9ab4808cb321d8e03aa5c33",
+"symbol": "ETH",
+"token": "1484",
+"ts": 1798710695,
+"tx": "0x071044632efbdfb1ba3a69e0330141cdb322d4afdaf6db28033a1e00c30f7982"
+},
+{
+"buyer": "0x6a4b99bc6f0be3927d1de36952f57fe98b8fcde6",
+"market": "OpenSea",
+"price": 0.157,
+"price_eth": 0.157,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0xa2943766233c3fb0952b7cf8832dc1ed7ecf0a88",
+"symbol": "WETH",
+"token": "434",
+"ts": 1798728095,
+"tx": "0x85aaf0fab4eee8b0b15bc12f7ebbb80f0644c789acaed749dd439543dcae4663"
+},
+{
+"buyer": "0xe93348b328f09bdd7ca877952aeecd0e533e5bb3",
+"market": "OpenSea",
+"price": 0.155,
+"price_eth": 0.155,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x6a4b99bc6f0be3927d1de36952f57fe98b8fcde6",
+"symbol": "WETH",
+"token": "434",
+"ts": 1798764743,
+"tx": "0xe5e70822471ec10f139b29f08c45ee8885bcf179e48f0e30c0f5e09466a5ffae"
+},
+{
+"buyer": "0x7b86f201e45d6e37c5c2b9ed8db85f4e13a0013c",
+"market": "OpenSea",
+"price": 0.17,
+"price_eth": 0.17,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x6a4b99bc6f0be3927d1de36952f57fe98b8fcde6",
+"symbol": "ETH",
+"token": "2161",
+"ts": 1798765415,
+"tx": "0x381285ef0deeef8301d3d7598c9ddef16e6df48fb00f138973b4ff9bb839e76d"
+},
+{
+"buyer": "0xd1fe671848a55dc653bdd6d1b2be2bc89464f2c2",
+"market": "OpenSea",
+"price": 0.152,
+"price_eth": 0.152,
+"protocol": "0x0000000000000068f116a894984e2db1123eb395",
+"seller": "0x6a4b99bc6f0be3927d1de36952f57fe98b8fcde6",
+"symbol": "WETH",
+"token": "977",
+"ts": 1798765919,
+"tx": "0x07245d45854597c283b9a1f6616639b0a24a4ddd25b7ec862e2050e65e6695ad"
 }
 ],
 "tx_to": {
